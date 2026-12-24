@@ -31,7 +31,7 @@ This redesign introduces a refreshed visual direction with a dark navy interface
 
 ### Original Design
 
-![Original Zoom Home Screen](assets/zoom-home-before.png)
+![Original Zoom Home Screen](assets/zoom-home-before.jpg)
 
 ### Redesigned UI
 
